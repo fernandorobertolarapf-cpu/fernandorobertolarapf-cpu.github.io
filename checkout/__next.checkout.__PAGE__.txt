@@ -1,47 +1,48 @@
 1:"$Sreact.fragment"
-2:I[14639,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/2-s-wo5xn--p_.js","/_next/static/chunks/1ku5g1zxfwrxi.js"],"Cabecalho"]
-3:I[59953,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/2-s-wo5xn--p_.js","/_next/static/chunks/1ku5g1zxfwrxi.js"],"Checkout"]
-4:I[14639,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/2-s-wo5xn--p_.js","/_next/static/chunks/1ku5g1zxfwrxi.js"],"Rodape"]
-5:I[72311,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/2-s-wo5xn--p_.js","/_next/static/chunks/1ku5g1zxfwrxi.js"],"Entradas"]
-6:I[39953,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/2-s-wo5xn--p_.js","/_next/static/chunks/1ku5g1zxfwrxi.js"],"WhatsAppFloat"]
-7:I[14681,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/2-s-wo5xn--p_.js","/_next/static/chunks/1ku5g1zxfwrxi.js"],"ConsentBanner"]
-8:I[39983,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/2-s-wo5xn--p_.js","/_next/static/chunks/1ku5g1zxfwrxi.js"],"PageTracker"]
+2:I[14639,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/3kj2toyob-kx3.js","/_next/static/chunks/15hnet0_s-3ix.js"],"Cabecalho"]
+3:I[59953,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/3kj2toyob-kx3.js","/_next/static/chunks/15hnet0_s-3ix.js"],"Checkout"]
+4:I[14639,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/3kj2toyob-kx3.js","/_next/static/chunks/15hnet0_s-3ix.js"],"Rodape"]
+5:I[72311,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/3kj2toyob-kx3.js","/_next/static/chunks/15hnet0_s-3ix.js"],"Entradas"]
+6:I[39953,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/3kj2toyob-kx3.js","/_next/static/chunks/15hnet0_s-3ix.js"],"WhatsAppFloat"]
+7:I[14681,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/3kj2toyob-kx3.js","/_next/static/chunks/15hnet0_s-3ix.js"],"ConsentBanner"]
+8:I[39983,["/_next/static/chunks/3fntmmi971322.js","/_next/static/chunks/3kj2toyob-kx3.js","/_next/static/chunks/15hnet0_s-3ix.js"],"PageTracker"]
 a:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
 b:"$Sreact.suspense"
 f:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
 10:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
 9:T4eb,[{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://fernandorobertolarapf-cpu.github.io/#empresa","name":"OnlineSat","legalName":"Online Sat Empreendimentos e Participações Ltda","taxID":"12.869.128/0001-75","url":"https://fernandorobertolarapf-cpu.github.io/","logo":"https://fernandorobertolarapf-cpu.github.io/brand/onlinesat-marca.png","image":"https://fernandorobertolarapf-cpu.github.io/brand/onlinesat-marca.png","telephone":"+55-19-3581-2031","email":"contato@onlinesat.com.br","foundingDate":"2010","address":{"@type":"PostalAddress","streetAddress":"Rua Dr. José Ferreira de Azambuja, 488","addressLocality":"Porto Ferreira","addressRegion":"SP","postalCode":"13660-166","addressCountry":"BR"},"hasMap":"https://www.google.com/maps/search/?api=1&query=Rua+Dr.+Jos%C3%A9+Ferreira+de+Azambuja%2C+488%2C+Porto+Ferreira+-+SP%2C+13660-166","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:30","closes":"17:30"}],"areaServed":"BR","sameAs":["https://www.instagram.com/onlinesat_rastreamento/","https://www.facebook.com/Onlinesatpf","https://www.youtube.com/channel/UCk9cJp5DcLAU9kpvOLzN_-g","https://www.linkedin.com/in/onlinesat-me/"]}]e:X
-27:X
-27:C
-0:{"buildId":"2hh5ntB-ltD9aJOzU-2c0","data":[{"rsc":["$","$1","c",{"children":[[["$","a",null,{"href":"#conteudo","className":"sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[60] focus:rounded-lg focus:bg-navy focus:px-4 focus:py-2 focus:text-white","children":"Pular para o conteúdo"}],["$","div",null,{"className":"pr pr-c casca","children":["$","$L2",null,{"fixo":true}]}],["$","main",null,{"id":"conteudo","tabIndex":-1,"className":"interna","children":["$","section",null,{"className":"bg-surface py-7 sm:py-10","children":["$","div",null,{"className":"container-x","children":[["$","h1",null,{"className":"mb-3 text-3xl font-extrabold text-navy sm:text-4xl","children":"Revise sua solicitação"}],["$","p",null,{"className":"mb-7 max-w-2xl leading-relaxed text-muted","children":"Revise os itens, escolha uma preferência de pagamento e fale com a equipe. Nenhuma cobrança ocorre nesta etapa."}],["$","$L3",null,{}]]}]}]}],["$","div",null,{"className":"pr pr-c","children":["$","$L4",null,{}]}],["$","$L5",null,{}],false,["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{"variant":"checkout"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$9"}}]],[["$","script","script-0",{"src":"/_next/static/chunks/2-s-wo5xn--p_.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1ku5g1zxfwrxi.js","async":true}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"isPartial":"$@d","staleTime":"$e","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0d294e"}]]}],["$","div",null,{"hidden":true,"children":["$","$L10",null,{"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Revise seu Pedido | OnlineSat"}],["$","meta","1",{"name":"description","content":"Revise soluções e quantidades, escolha a preferência de pagamento e prepare o contato com a OnlineSat. Nenhuma cobrança ocorre nesta etapa."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://fernandorobertolarapf-cpu.github.io/checkout/"}],["$","meta","4",{"name":"format-detection","content":"telephone=no"}],["$","meta","5",{"property":"og:title","content":"Revise seu Pedido | OnlineSat"}],["$","meta","6",{"property":"og:description","content":"Revise soluções e quantidades, escolha a preferência de pagamento e prepare o contato com a OnlineSat. Nenhuma cobrança ocorre nesta etapa."}],["$","meta","7",{"property":"og:url","content":"https://fernandorobertolarapf-cpu.github.io/checkout/"}],"$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22"]}]}]}],"$L23"]}],"isPartial":"$@24","staleTime":"$e","varyParams":null},{"rsc":"$L25","isPartial":"$@26","staleTime":"$e","varyParams":"$27"}],"isUpgradeableISRFallback":false,"a":"$@28","rootVaryParams":null,"needsRuntimeRequest":"$@29"}
-2a:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
-2b:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
-2c:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+28:X
+28:C
+0:{"buildId":"yIXKNwgHeKndfXCOErUUr","data":[{"rsc":["$","$1","c",{"children":[[["$","a",null,{"href":"#conteudo","className":"sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[60] focus:rounded-lg focus:bg-navy focus:px-4 focus:py-2 focus:text-white","children":"Pular para o conteúdo"}],["$","div",null,{"className":"pr pr-c casca","children":["$","$L2",null,{"fixo":true}]}],["$","main",null,{"id":"conteudo","tabIndex":-1,"className":"interna","children":[["$","section",null,{"className":"bg-navy py-5 text-white sm:py-6","children":["$","div",null,{"className":"container-x","children":[["$","h1",null,{"className":"text-3xl font-extrabold sm:text-4xl","children":"Revise seu pedido"}],["$","p",null,{"className":"mt-2 max-w-3xl leading-relaxed text-white/85","children":"Confira os itens e escolha como prefere pagar. Nenhuma cobrança ocorre nesta etapa."}]]}]}],["$","section",null,{"className":"bg-surface py-4 sm:py-6","children":["$","div",null,{"className":"container-x","data-no-sticky":true,"children":["$","$L3",null,{}]}]}]]}],["$","div",null,{"className":"pr pr-c","children":["$","$L4",null,{}]}],["$","$L5",null,{}],false,["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{"variant":"checkout"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$9"}}]],[["$","script","script-0",{"src":"/_next/static/chunks/3kj2toyob-kx3.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/15hnet0_s-3ix.js","async":true}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"isPartial":"$@d","staleTime":"$e","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0d294e"}]]}],["$","div",null,{"hidden":true,"children":["$","$L10",null,{"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Revise seu Pedido | OnlineSat"}],["$","meta","1",{"name":"description","content":"Revise soluções e quantidades, escolha a preferência de pagamento e prepare o contato com a OnlineSat. Nenhuma cobrança ocorre nesta etapa."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://fernandorobertolarapf-cpu.github.io/checkout/"}],["$","meta","4",{"name":"format-detection","content":"telephone=no"}],["$","meta","5",{"property":"og:title","content":"Revise seu Pedido | OnlineSat"}],["$","meta","6",{"property":"og:description","content":"Revise soluções e quantidades, escolha a preferência de pagamento e prepare o contato com a OnlineSat. Nenhuma cobrança ocorre nesta etapa."}],"$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23"]}]}]}],"$L24"]}],"isPartial":"$@25","staleTime":"$e","varyParams":null},{"rsc":"$L26","isPartial":"$@27","staleTime":"$e","varyParams":"$28"}],"isUpgradeableISRFallback":false,"a":"$@29","rootVaryParams":null,"needsRuntimeRequest":"$@2a"}
+2b:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+2c:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+2d:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
 c:null
-11:["$","meta","8",{"property":"og:site_name","content":"OnlineSat"}]
-12:["$","meta","9",{"property":"og:locale","content":"pt_BR"}]
-13:["$","meta","10",{"property":"og:image","content":"https://fernandorobertolarapf-cpu.github.io/opengraph-image.png"}]
-14:["$","meta","11",{"property":"og:image:width","content":"1200"}]
-15:["$","meta","12",{"property":"og:image:height","content":"630"}]
-16:["$","meta","13",{"property":"og:image:alt","content":"OnlineSat — Rastreamento de veículos, frotas e câmeras pelo celular"}]
-17:["$","meta","14",{"property":"og:type","content":"website"}]
-18:["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}]
-19:["$","meta","16",{"name":"twitter:title","content":"Revise seu Pedido | OnlineSat"}]
-1a:["$","meta","17",{"name":"twitter:description","content":"Revise soluções e quantidades, escolha a preferência de pagamento e prepare o contato com a OnlineSat. Nenhuma cobrança ocorre nesta etapa."}]
-1b:["$","meta","18",{"name":"twitter:image","content":"https://fernandorobertolarapf-cpu.github.io/opengraph-image.png"}]
-1c:["$","meta","19",{"name":"twitter:image:alt","content":"OnlineSat — Rastreamento de veículos, frotas e câmeras pelo celular"}]
-1d:["$","meta","20",{"name":"twitter:image:width","content":"1200"}]
-1e:["$","meta","21",{"name":"twitter:image:height","content":"630"}]
-1f:["$","link","22",{"rel":"icon","href":"/brand/icone.svg","type":"image/svg+xml"}]
-20:["$","link","23",{"rel":"icon","href":"/brand/favicon-48.png","sizes":"48x48","type":"image/png"}]
-21:["$","link","24",{"rel":"apple-touch-icon","href":"/brand/apple-touch-icon.png"}]
-22:["$","$L2a","25",{}]
-23:["$","meta",null,{"name":"next-size-adjust","content":""}]
-25:["$","$1","c",{"children":[null,["$","$L2b",null,{"parallelRouterKey":"children","template":["$","$L2c",null,{}]}]]}]
-29:true
+11:["$","meta","7",{"property":"og:url","content":"https://fernandorobertolarapf-cpu.github.io/checkout/"}]
+12:["$","meta","8",{"property":"og:site_name","content":"OnlineSat"}]
+13:["$","meta","9",{"property":"og:locale","content":"pt_BR"}]
+14:["$","meta","10",{"property":"og:image","content":"https://fernandorobertolarapf-cpu.github.io/opengraph-image.png"}]
+15:["$","meta","11",{"property":"og:image:width","content":"1200"}]
+16:["$","meta","12",{"property":"og:image:height","content":"630"}]
+17:["$","meta","13",{"property":"og:image:alt","content":"OnlineSat — Rastreamento de veículos, frotas e câmeras pelo celular"}]
+18:["$","meta","14",{"property":"og:type","content":"website"}]
+19:["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}]
+1a:["$","meta","16",{"name":"twitter:title","content":"Revise seu Pedido | OnlineSat"}]
+1b:["$","meta","17",{"name":"twitter:description","content":"Revise soluções e quantidades, escolha a preferência de pagamento e prepare o contato com a OnlineSat. Nenhuma cobrança ocorre nesta etapa."}]
+1c:["$","meta","18",{"name":"twitter:image","content":"https://fernandorobertolarapf-cpu.github.io/opengraph-image.png"}]
+1d:["$","meta","19",{"name":"twitter:image:alt","content":"OnlineSat — Rastreamento de veículos, frotas e câmeras pelo celular"}]
+1e:["$","meta","20",{"name":"twitter:image:width","content":"1200"}]
+1f:["$","meta","21",{"name":"twitter:image:height","content":"630"}]
+20:["$","link","22",{"rel":"icon","href":"/brand/icone.svg","type":"image/svg+xml"}]
+21:["$","link","23",{"rel":"icon","href":"/brand/favicon-48.png","sizes":"48x48","type":"image/png"}]
+22:["$","link","24",{"rel":"apple-touch-icon","href":"/brand/apple-touch-icon.png"}]
+23:["$","$L2b","25",{}]
+24:["$","meta",null,{"name":"next-size-adjust","content":""}]
+26:["$","$1","c",{"children":[null,["$","$L2c",null,{"parallelRouterKey":"children","template":["$","$L2d",null,{}]}]]}]
+2a:true
 e:300
 e:C
-28:0
-24:"$undefined"
-26:"$undefined"
+29:0
+25:"$undefined"
+27:"$undefined"
 d:"$undefined"
