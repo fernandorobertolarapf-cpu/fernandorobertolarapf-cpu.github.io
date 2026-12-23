@@ -7,4 +7,4 @@
 :HL["/propostas/cena-poster.webp","image",{"fetchPriority":"high"}]
 :HL["/propostas/previa-b.webp","image",{"fetchPriority":"high"}]
 :HL["/propostas/estudio-truck-raio.webp","image",{"fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"propostas","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"hvNwxBSkzcGJPXmh_BCWF"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"propostas","param":null,"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"RdDp-RFr8EyYSYBmvu8Ck"}
