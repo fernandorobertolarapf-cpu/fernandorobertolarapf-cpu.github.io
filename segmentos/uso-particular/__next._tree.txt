@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/2s7sxn7lt05-6.css","style"]
+:HL["/_next/static/chunks/0g2hx5e0mtd42.css","style"]
 :HL["/_next/static/media/c41ca59f1c34ba31-s.p.2y2uoi4t910qy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/cenas/tec-car.webp","image",{"fetchPriority":"high"}]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"segmentos","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"uso-particular","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"yIXKNwgHeKndfXCOErUUr"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"segmentos","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"uso-particular","siblings":[]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"yUgkxocudni8QqT7IHgws"}
